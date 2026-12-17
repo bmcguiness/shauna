@@ -172,23 +172,12 @@ export default function Home() {
           </div>
           <div className="max-w-2xl space-y-4">
             <h2 className={sectionTitle}>About Shauna</h2>
-            <p className="pt-2 font-serif text-[26px] leading-snug text-forest italic">
-              A reluctant California girl who would rather have rain than sunshine.
+            {/* Shauna's own words, verbatim from her original Wix site. Do not edit or paraphrase. */}
+            <p>
+              {"I was raised to entertain ideas of the absurd, which kept me busy throughout my childhood. My grandfather had me writing books on folded paper from a very young age. He also brought me to my first musical when I was six, and I began directing mini-productions with my friends, soon after. One of my supportive elementary school teachers would make carbon copies of my scripts. I tracked her down on Facebook to thank her!"}
             </p>
             <p>
-              Shauna McGuiness is an author and poet whose novels range from young adult adventure to magical realism,
-              science fiction and psychological horror. Her first novel, <cite>Frankie in Paris</cite>, spent a week as
-              the #1 bestselling YA book. She won <cite>Me First Magazine</cite>’s short story competition, and her
-              poetry and short fiction have appeared in several anthologies.
-            </p>
-            <p>
-              She was raised to entertain absurd ideas. Her grandfather had her writing “books” on folded paper as a
-              little girl, and she has wanted to be a writer ever since first grade. Today she lives in Northern
-              California with her husband, two grown children and her dog, Bravo, and is usually distracted by the next
-              creative project while juggling manuscripts and family.
-            </p>
-            <p>
-              She is currently at work on the fourth <cite>Axe’s Daughter</cite> book.
+              {"When I'm not writing or hanging out with my husband, two adult kids, and my pup, Bravo, I'm making steampunk jewelry."}
             </p>
           </div>
         </div>
